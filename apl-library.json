@@ -1,0 +1,20 @@
+{
+  "name": "django_guid",
+  "package": "django-guid",
+  "version": "1.0.0",
+  "title": "مكتبة django_guid — مكتبة django_guid للغة APL للغة APL",
+  "description": "مكتبة django_guid للغة APL. كلمات عربية للغة APL تلف حزمة django_guid.",
+  "entry": "django_guid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-guid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_guid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_guid"
+}
